@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Dezven Indiana</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Dezven</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Experience</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Testimonial</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                ☰
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECTION HERO -->
+    <section class="hero">
+        <div class="shape shape-top"></div>
+        <div class="shape shape-bottom"></div>
+
+        <div class="hero-text">
+            <p class="intro">Hi There, I'm</p>
+            <h1>Dezven <span>Indiana</span></h1>
+            <h2>Freelance Developer |</h2>
+            <p class="description">
+                Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+                Lorem Ipsum has been the industry's standard dummy text.
+            </p>
+            <a href="#" class="btn">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-container">
+                <img src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI1LTA3L3NyLWltYWdlLTI1MDcyMDI1LWF1LXMtMDkzLmpwZw.jpg" alt="">
+                <div class="circle red-circle"></div>
+                <div class="circle black-circle"></div>
+                <div class="dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Menu hamburger responsive
+        const toggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        toggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
